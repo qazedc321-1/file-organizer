@@ -4,18 +4,19 @@
 
 ## 格式规范
 
-每个想法/程序一个目录（根目录的 File Organizer 除外，它是本仓库的第一个程序），目录内 README 按四段写：
+每个想法/程序一个目录（根目录的 File Organizer 除外，它是本仓库的第一个程序）。目录内的 README 只写三段：
 
-1. **来源思路**：这个文件/程序是怎么想到的
+1. **来源思路**：这个想法/程序是怎么想到的
 2. **是做什么的**：这个 App 或程序的功能
 3. **能怎么用**：使用方式或设想流程
-4. **代码 / 程序**：代码放在同一目录下；未开工的注明状态
+
+第四部分——App 本体、代码和其他文件——放在同一目录的新文件中，不写进 README。
 
 想法索引见 [IDEAS.md](IDEAS.md)。
 
 ## 项目列表
 
-- [File Organizer](#file-organizer)：一键整理混乱的文件夹（本页下方）
+- [File Organizer](#file-organizer)：一键整理混乱的文件夹（本页下方，代码为根目录 organizer.py）
 - [AI 每日一课读完一本书](ai-book-daily/README.md)：给书名，AI 分析拆课，每日一课读完一整本书（想法阶段）
 
 ---
@@ -57,7 +58,3 @@ python organizer.py C:\Users\emo\Downloads
 | 3D模型 | stl, step, sldprt, obj... |
 
 自定义分类：编辑 `organizer.py` 中的 `RULES` 字典，添加你自己的扩展名和分类即可。
-
-## 代码 / 程序
-
-代码在仓库根目录：`organizer.py`。
